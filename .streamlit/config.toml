@@ -1,0 +1,31 @@
+# Streamlit settings for NeuroSeg.
+# The native theme colours buttons, sliders and inputs; assets/styles.css
+# only adds cards, headers and spacing on top of this.
+
+[server]
+maxUploadSize = 200          # MB, same limit as config.MAX_UPLOAD_MB
+runOnSave = false
+
+[client]
+toolbarMode = "viewer"     # hides the Deploy button
+
+[browser]
+gatherUsageStats = false
+
+[theme]
+# Dark professional theme, matching the landing page.
+base = "dark"
+primaryColor = "#CF9A82"             # terracotta accent: sliders, toggles, focus
+backgroundColor = "#0F1215"          # near-black page
+secondaryBackgroundColor = "#1A2026" # inputs, expanders
+textColor = "#ECEAE5"                # warm off-white text
+borderColor = "#2A3138"
+baseRadius = "10px"
+font = "sans-serif"
+
+[theme.sidebar]
+backgroundColor = "#0B0E11"
+textColor = "#ECEAE5"
+secondaryBackgroundColor = "#161B20"
+borderColor = "#22282E"
+primaryColor = "#CF9A82"

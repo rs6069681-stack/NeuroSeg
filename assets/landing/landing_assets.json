@@ -1,0 +1,56 @@
+{
+  "source": "MNI ICBM152 2009a T1 template (nilearn)",
+  "shape": [
+    197,
+    233,
+    189
+  ],
+  "axial_slices": [
+    56,
+    75,
+    90,
+    105,
+    120,
+    139
+  ],
+  "processing_slice": 98,
+  "segmentation_demo": {
+    "global": {
+      "label": "Global threshold",
+      "regions": 1,
+      "area_px": 1331,
+      "dice": 0.995,
+      "iou": 0.99,
+      "sensitivity": 0.99,
+      "specificity": 1.0
+    },
+    "adaptive": {
+      "label": "Adaptive threshold",
+      "regions": 3,
+      "area_px": 1471,
+      "dice": 0.945,
+      "iou": 0.895,
+      "sensitivity": 0.989,
+      "specificity": 0.995
+    },
+    "otsu": {
+      "label": "Otsu threshold",
+      "regions": 1,
+      "area_px": 1310,
+      "dice": 0.987,
+      "iou": 0.974,
+      "sensitivity": 0.974,
+      "specificity": 1.0
+    },
+    "watershed": {
+      "label": "Marker-controlled watershed",
+      "regions": 1,
+      "area_px": 1339,
+      "dice": 0.998,
+      "iou": 0.996,
+      "sensitivity": 0.996,
+      "specificity": 1.0
+    }
+  },
+  "true_area_px": 1345
+}

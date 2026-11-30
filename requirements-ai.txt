@@ -1,0 +1,5 @@
+# Optional: only needed for the "AI (U-Net)" algorithm.
+# Install after requirements.txt:  pip install -r requirements-ai.txt
+# On Windows this installs the CPU build of PyTorch (no graphics card needed).
+torch>=2.2
+segmentation-models-pytorch>=0.3.3

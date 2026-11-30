@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+venv/
+
+# NeuroSeg runtime data: never commit patient images, results or the database
+data/uploads/*
+data/processed/*
+data/reports/*
+!data/uploads/.gitkeep
+!data/processed/.gitkeep
+!data/reports/.gitkeep
+data/*.db
+datasets/
+results/
+
+# Editors / OS
+.vscode/settings.json
+.DS_Store
+Thumbs.db
+
+# Optional U-Net weights (about 100 MB): copy model.pth into models/ yourself
+models/*.pth

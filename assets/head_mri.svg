@@ -1,0 +1,18 @@
+<svg opacity="0.5" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 340" stroke-linecap="round" stroke-linejoin="round">
+  <!-- Simple sagittal head MRI drawing made for NeuroSeg (decoration only, not patient data). -->
+  <path d="M112 332 L110 282 C100 264 82 258 60 255 C44 252 37 242 34 224 L37 214 L32 206 L35 194 L20 186 C23 172 31 160 39 150 L41 120 C46 64 82 24 142 24 C204 24 256 70 263 140 C270 200 252 262 232 332 Z"
+        fill="#78856B" fill-opacity="0.16" stroke="#78856B" stroke-opacity="0.45" stroke-width="3"/>
+  <path d="M58 122 C60 66 102 38 150 38 C208 38 248 80 250 138 C252 168 246 184 238 194"
+        fill="none" stroke="#78856B" stroke-opacity="0.35" stroke-width="7"/>
+  <path d="M72 122 C72 74 110 50 158 50 C212 50 244 88 242 140 C241 168 226 184 202 184 C186 176 170 174 150 180 C120 188 94 176 82 160 C74 150 72 136 72 122 Z"
+        fill="#78856B" fill-opacity="0.22" stroke="#78856B" stroke-opacity="0.55" stroke-width="2.5"/>
+  <g fill="none" stroke="#78856B" stroke-opacity="0.45" stroke-width="2.2">
+    <path d="M118 122 C140 104 182 102 206 126 C190 120 150 118 126 128 Z" fill="#FFFFFF" fill-opacity="0.35"/>
+    <path d="M94 92 q10 8 4 20 M112 66 q-4 14 8 22 M140 56 q6 14 -4 26 M170 58 q-8 14 4 24 M198 70 q-12 10 -4 24
+             M222 96 q-14 4 -10 20 M232 132 q-14 0 -16 14 M90 136 q12 2 14 14 M120 150 q8 -8 18 0 M178 152 q8 8 18 2"/>
+  </g>
+  <ellipse cx="212" cy="202" rx="30" ry="19" fill="#78856B" fill-opacity="0.26" stroke="#78856B" stroke-opacity="0.5" stroke-width="2.2"/>
+  <path d="M190 198 q22 -6 46 4 M188 206 q24 -4 48 4" fill="none" stroke="#78856B" stroke-opacity="0.4" stroke-width="1.6"/>
+  <path d="M164 178 C170 212 168 244 172 300" fill="none" stroke="#78856B" stroke-opacity="0.35" stroke-width="16"/>
+  <ellipse cx="74" cy="150" rx="10" ry="7" fill="#78856B" fill-opacity="0.25"/>
+</svg>

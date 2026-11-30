@@ -1,0 +1,67 @@
+/* Loaded by ui/theme.py in Dark mode, after styles.css.
+   Page #0F1215 · Card #161B20 · Line #262C33 · Text #ECEAE5 · Muted #A3A9AF · Accent terracotta #CF9A82
+   Sans-serif type like the landing page. Later rules override every older theme above. */
+[data-testid="stHeader"] { background: rgba(15,18,21,.92) !important; }
+.ns-header { border-bottom: 1px solid #262C33; }
+@media (min-width: 900px) { .ns-header { padding-right: 0; } }
+.ns-eyebrow { color: #CF9A82 !important; font-weight: 600 !important; letter-spacing: .14em; }
+.ns-title { font-family: Inter, "Segoe UI", system-ui, sans-serif !important; font-size: 2.3rem !important; font-weight: 600 !important; color: #ECEAE5 !important; letter-spacing: -.02em; }
+.ns-subtitle { color: #A3A9AF !important; font-weight: 400 !important; }
+.stMainBlockContainer h3, .stMainBlockContainer h4, .block-container h4, [data-testid="stMainBlockContainer"] h3 {
+  font-family: Inter, "Segoe UI", system-ui, sans-serif !important; color: #ECEAE5 !important; font-weight: 600 !important; font-size: 1.3rem !important; letter-spacing: -.01em; }
+.ns-card { background-color: #161B20 !important; border: 1px solid #262C33; border-left: 1px solid #262C33; border-top: 2px solid #CF9A82; border-radius: 12px; box-shadow: none; }
+.ns-card-label { color: #A3A9AF !important; font-weight: 500 !important; letter-spacing: .08em; }
+.ns-card-value { font-family: Inter, "Segoe UI", system-ui, sans-serif; font-size: 1.7rem !important; color: #ECEAE5 !important; font-weight: 500 !important; }
+.ns-card-note { color: #CF9A82 !important; font-weight: 400 !important; }
+.ns-panel { background-color: #161B20 !important; border: 1px solid #262C33; border-radius: 12px; }
+.ns-panel h4 { color: #ECEAE5 !important; }
+.ns-panel p, .ns-panel div { color: #B9BEC3; font-weight: 400; }
+.ns-step { background-color: #161B20 !important; border-left: 2px solid #CF9A82; border-radius: 10px; }
+.ns-step-title { color: #ECEAE5 !important; font-family: Inter, "Segoe UI", system-ui, sans-serif; font-size: 1rem !important; font-weight: 600 !important; }
+.ns-step-body { color: #A3A9AF !important; font-weight: 400 !important; }
+.ns-caption { color: #A3A9AF; }
+.ns-disclaimer { background: rgba(207,154,130,.08); border: 1px solid rgba(207,154,130,.35); color: #E2B9A6 !important; border-radius: 10px; }
+[data-testid="stMain"] [data-testid="stMarkdownContainer"] > p, [data-testid="stMain"] [data-testid="stMarkdownContainer"] li,
+[data-testid="stMain"] [data-testid="stWidgetLabel"] p { color: #D9DCDF; font-weight: 400; }
+[data-testid="stMain"] [data-testid="stCaptionContainer"], [data-testid="stMain"] [data-testid="stCaptionContainer"] * { color: #9AA1A8; font-weight: 400; }
+
+/* Sidebar */
+[data-testid="stSidebar"] { background: #0B0E11; border-right: 1px solid #1E2429; }
+[data-testid="stNavSectionHeader"] { color: #CF9A82 !important; font-weight: 600 !important; }
+[data-testid="stSidebarNav"] a span { color: #C9CDD1 !important; font-weight: 500 !important; }
+[data-testid="stSidebarNav"] a:hover { background: #161B20 !important; }
+[data-testid="stSidebarNav"] a[aria-current="page"], [data-testid="stSidebarNav"] a[aria-current="page"]:hover { background: #ECEAE5 !important; }
+[data-testid="stSidebarNav"] a[aria-current="page"] * { color: #0F1215 !important; }
+.ns-sidebar-guide { background: #12161A; border: 1px solid #22282E; border-left: 2px solid #CF9A82; }
+.ns-guide-title { color: #CF9A82; font-weight: 600; }
+.ns-sidebar-guide li, .ns-sidebar-status { color: #C9CDD1; font-weight: 400; }
+.ns-sidebar-status b { color: #ECEAE5; font-weight: 600; }
+.ns-sidebar-disclaimer { color: #E2B9A6; font-weight: 400; border-top: 1px solid #22282E; }
+[data-testid="stSidebar"] [data-testid="stMarkdownContainer"] p, [data-testid="stSidebar"] [data-testid="stCaptionContainer"] { color: #C9CDD1; }
+
+/* MRI Upload page */
+.ns-upload-hero { background: #161B20; border: 1px solid #262C33; border-radius: 14px; color: #ECEAE5; }
+.ns-upload-title { font-family: Inter, "Segoe UI", system-ui, sans-serif; font-size: 1.6rem; font-weight: 600; letter-spacing: -.01em; }
+.ns-upload-step { color: #CF9A82; }
+.ns-upload-text { color: #A3A9AF; }
+.ns-upload-icon { background: rgba(236,234,229,.06); }
+.ns-upload-chips span { background: rgba(236,234,229,.05); border-color: #2A3138; color: #C9CDD1; }
+[data-testid="stFileUploaderDropzone"] { background: #12161A !important; border: 1px dashed #4A535C !important; border-radius: 12px !important; }
+[data-testid="stFileUploaderDropzone"] * { color: #C9CDD1 !important; }
+[data-testid="stFileUploaderDropzone"] button { background: #ECEAE5 !important; border-radius: 8px !important; }
+[data-testid="stFileUploaderDropzone"] button, [data-testid="stFileUploaderDropzone"] button * { color: #0F1215 !important; }
+[data-testid="stFileUploaderDropzone"] [data-testid="stFileChip"], [data-testid="stFileUploaderDropzone"] [data-testid="stFileChip"] * { color: #ECEAE5 !important; }
+[data-testid="stFileUploader"] section + div [data-testid="stFileChip"] { background: #161B20; }
+.ns-format { background: #161B20; color: #ECEAE5; border: 1px solid #262C33; border-top: 2px solid #CF9A82; border-radius: 12px; }
+.ns-format-title { font-family: Inter, "Segoe UI", system-ui, sans-serif; font-size: 1.05rem; color: #ECEAE5; }
+.ns-format-text { color: #A3A9AF; }
+.ns-viewer-label { background: #161B20; color: #ECEAE5; border: 1px solid #262C33; border-bottom: none; }
+.st-key-ns_viewer { background: #000000; border-color: #262C33; }
+
+/* Buttons: off-white primary like the landing page's "Open the app" */
+[data-testid="stMain"] button[kind="primary"] { background: #ECEAE5 !important; border-color: #ECEAE5 !important; border-radius: 8px; }
+[data-testid="stMain"] button[kind="primary"], [data-testid="stMain"] button[kind="primary"] *,
+[data-testid="stMain"] .stDownloadButton button, [data-testid="stMain"] .stDownloadButton button * { color: #0F1215 !important; }
+[data-testid="stMain"] .stDownloadButton button { background: #ECEAE5 !important; border-color: #ECEAE5 !important; }
+[data-testid="stMain"] button[kind="primary"]:hover, [data-testid="stMain"] .stDownloadButton button:hover { background: #FFFFFF !important; }
+[data-testid="stMain"] button[kind="secondary"] { background: transparent; border-color: #3A424A; color: #ECEAE5; }

@@ -1,0 +1,21 @@
+/* Loaded by ui/theme.py in Mixed mode: light pages with the dark sidebar and header of the landing page. */
+[data-testid="stHeader"] { background: rgba(15,18,21,.95) !important; }
+[data-testid="stHeader"] * { color: #ECEAE5; }
+/* Sidebar */
+[data-testid="stSidebar"] { background: #0B0E11; border-right: 1px solid #1E2429; }
+[data-testid="stNavSectionHeader"] { color: #CF9A82 !important; font-weight: 600 !important; }
+[data-testid="stSidebarNav"] a span { color: #C9CDD1 !important; font-weight: 500 !important; }
+[data-testid="stSidebarNav"] a:hover { background: #161B20 !important; }
+[data-testid="stSidebarNav"] a[aria-current="page"], [data-testid="stSidebarNav"] a[aria-current="page"]:hover { background: #ECEAE5 !important; }
+[data-testid="stSidebarNav"] a[aria-current="page"] * { color: #0F1215 !important; }
+.ns-sidebar-guide { background: #12161A; border: 1px solid #22282E; border-left: 2px solid #CF9A82; }
+.ns-guide-title { color: #CF9A82; font-weight: 600; }
+.ns-sidebar-guide li, .ns-sidebar-status { color: #C9CDD1; font-weight: 400; }
+.ns-sidebar-status b { color: #ECEAE5; font-weight: 600; }
+.ns-sidebar-disclaimer { color: #E2B9A6; font-weight: 400; border-top: 1px solid #22282E; }
+[data-testid="stSidebar"] [data-testid="stMarkdownContainer"] p, [data-testid="stSidebar"] [data-testid="stCaptionContainer"] { color: #C9CDD1; }
+
+/* Upload banner in the landing page's dark tone */
+.ns-upload-hero { background: #161B20; border: 1px solid #262C33; color: #ECEAE5; }
+.ns-upload-step { color: #CF9A82; }
+.ns-upload-text { color: #A3A9AF; }
